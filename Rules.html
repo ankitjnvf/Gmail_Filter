@@ -77,6 +77,32 @@
       text-align: center;
     }
 
+    /* Keep all rule columns, including Edit and Delete, within the table width. */
+    #content table {
+      min-width: 0;
+      table-layout: fixed;
+    }
+
+    #content th,
+    #content td {
+      padding: 10px 8px;
+      overflow-wrap: anywhere;
+    }
+
+    #content th {
+      white-space: normal;
+    }
+
+    #content .action-cell {
+      width: 78px;
+      padding: 10px 4px;
+    }
+
+    #content .action-cell button {
+      padding: 7px 8px;
+      max-width: 100%;
+    }
+
     button {
       font-size: 14px;
       padding: 7px 15px;
